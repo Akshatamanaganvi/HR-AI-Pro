@@ -1,0 +1,16 @@
+month,department,projects_completed,attrition_rate,avg_experience_years,training_hours,performance_score,current_employees,new_hires_last_month,new_hires_needed
+1,Engineering,8,0.12,5.5,12,85,120,5,6
+2,Engineering,7,0.10,5.3,10,82,118,4,5
+3,Engineering,9,0.08,5.6,11,87,121,3,4
+4,Sales,6,0.15,4.2,14,78,95,6,7
+5,Sales,5,0.18,3.9,15,75,90,8,9
+6,Sales,7,0.12,4.0,13,80,92,7,8
+7,HR,4,0.05,6.2,9,90,40,1,1
+8,HR,5,0.07,6.0,10,88,42,2,2
+9,Finance,6,0.09,7.1,11,84,50,2,3
+10,Finance,7,0.08,7.5,12,86,52,2,2
+11,Marketing,6,0.14,4.8,13,77,70,5,6
+12,Marketing,5,0.16,4.6,15,73,68,6,7
+13,Support,8,0.11,5.2,10,81,110,4,5
+14,Support,9,0.09,5.3,9,84,112,3,3
+15,Support,7,0.10,5.1,11,83,111,4,4

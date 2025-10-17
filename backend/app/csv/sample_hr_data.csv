@@ -1,0 +1,11 @@
+employee_id,age,years_at_company,monthly_hours,promotions,satisfaction,department,salary_level,left
+101,25,1,180,0,2,Sales,Low,1
+102,38,8,200,2,4,IT,High,0
+103,29,3,240,0,1,HR,Low,1
+104,41,10,150,3,5,Finance,Medium,0
+105,27,2,250,0,1,IT,Low,1
+106,35,6,180,1,4,Sales,Medium,0
+107,44,12,160,4,5,Finance,High,0
+108,31,4,210,0,2,IT,Low,1
+109,28,2,195,0,3,HR,Medium,0
+110,33,5,175,1,4,Sales,Medium,0

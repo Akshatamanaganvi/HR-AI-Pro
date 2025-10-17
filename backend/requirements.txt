@@ -1,0 +1,15 @@
+Flask
+flask_sqlalchemy
+flask_migrate
+flask_jwt_extended
+python-dotenv
+pdfminer.six
+python-docx
+spacy
+flashtext
+sentence-transformers
+scikit-learn
+xgboost
+prophet
+joblib
+openai

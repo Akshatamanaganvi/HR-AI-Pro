@@ -1,0 +1,63 @@
+Backend Overview:
+
+Framework: Flask
+
+Extensions:
+
+Flask_SQLAlchemy → ORM for database
+
+Flask_CORS → Enable cross-origin requests
+
+Flask_JWT_Extended → JWT authentication
+
+Environment Variables: .env file contains:
+
+DATABASE_URI → connection to MySQL/SQLite
+
+SECRET_KEY → Flask secret key
+
+JWT_SECRET_KEY → JWT token signing
+
+Blueprints (API Modules):
+
+Blueprint	URL Prefix	Description
+auth_bp	/api/auth	User login, signup, JWT
+employee_bp	/api/employees	CRUD operations for employees
+department_bp	/api/departments	Department management
+leave_bp	/api/leaves	Leave requests & approvals
+attendance_bp	/api/attendance	Attendance tracking
+payroll_bp	/api/payrolls	Payroll management
+reviews_bp	/api/reviews	Employee performance reviews
+training_bp	/api/training	Training program management
+reports_bp	/api/reports	PDF/Word report generation
+resume_bp	/api/resumes	Resume upload & parsing
+attrition_bp	/api/attrition	Attrition prediction API
+hiring_bp	/api/hiring	Hiring forecast API
+dashboard_bp	/api/dashboard	Aggregated dashboard data
+chat_bp	/api/chat	Chatbot / LLM integration
+
+Upload Folder:
+
+Resumes and other files are stored in:
+
+uploads/
+
+2. Add to Architecture Diagram
+
+You can update your Mermaid or PNG diagram to show:
+
+Frontend → Backend (Flask) → Database
+Backend Modules:
+- Auth
+- Employees
+- Departments
+- Leave
+- Attendance
+- Payroll
+- Training
+- Reports
+- Resume Parser
+- Attrition Model
+- Hiring Forecast
+- Dashboard
+- Chatbot
